@@ -13,8 +13,8 @@ The user's reference is instagram.com/me_mohit_rajput (27 Dec 2026: "we gotta fo
 9. Close: comment "Day N+1" for the next lesson, follow, and tomorrow's topic as a question, with the series name said once here too ("kal, Learn AI in 21 Days ke Day 3 mein..."). Vary the wording and order daily. Say "kal", or "kal dopahar"; never an exact minute.
 
 ## Series name (user's rule, 27 Dec 2026: from Day 2 on, always say the series name with the day)
-Names, in the user's own pattern: Learn AI in 21 Days, Learn Meta Ads in 65 Days, Learn Google Ads in 65 Days, Learn Digital Marketing in 60 Days, Learn SEO in 15 Days. (The trailer and Day 1 used the older name "21 Days of AI"; do not use it again.)
-Use the name in all of these: the voice near the start and in the close, the header badge on every scene ("Learn AI in 21 Days | Day 2"; shrink the badge text if needed so it stays on one line beside the SkillRift name), the big day scene, the cover, and the first two lines of the caption. kit/day-01-* was made before this rule: copy its build, not its "Day 1 of 21" or "21 Days of AI" wording.
+Names, in the user's own pattern: Learn AI in 21 Days, Learn Meta Ads in 65 Days, Learn Google Ads in 65 Days, Learn Digital Marketing in 60 Days, Learn SEO in 15 Days. (Only the trailer used the older name "21 Days of AI"; do not use it again.)
+Use the name in all of these: the voice near the start and in the close, the header badge on every scene ("Learn AI in 21 Days | Day 2"; shrink the badge text if needed so it stays on one line beside the SkillRift name), the big day scene, the cover, and the first two lines of the caption. kit/day-01-* already follows this rule.
 
 ## How the lines sound
 - Short spoken lines, 4 to 10 words, one idea each. Break a long thought into two lines that lead into each other with aur, lekin, toh, isliye.
