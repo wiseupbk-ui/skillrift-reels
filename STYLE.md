@@ -3,14 +3,18 @@ The user's reference is instagram.com/me_mohit_rajput (27 Dec 2026: "we gotta fo
 
 ## Order of beats (75-90 seconds, about 175-210 words)
 1. Hook, 0-6 s. One direct question about something the viewer already sees or worries about, spoken to "aap". No greeting, no intro, no "aaj ke video mein".
-2. Day counter, right after the hook: "Aaj hai Day N of 21" (or the series' length), plus one line promising the answer today.
+2. Series name + day, right after the hook: "Aaj hai 21 Days of AI ka Day 2" (voice script: "आज है twenty one days of AI का Day two"), plus one line promising the answer today. Never a bare "Day 2" or "Day 2 of 21".
 3. Answer early, by about 15 s. Name the concept, then define it in plain words with "matlab".
 4. One everyday Indian example carried through the whole explanation (a kirana shop, tuition centre, salon, boutique, job seeker; change it daily). Let the viewer act in it: "aap AI ko bolte ho ki...".
 5. Break it into 2 or 3 counted points ("sirf teen cheezein yaad rakho", "Number ek..."). Short parallel lines, often questions.
 6. Sach beat on a white full-screen scene: "Lekin ek baat yaad rakhna" or "Sach ye hai", then the honest limit or the myth broken. Every reel has this.
 7. "Aaj ka practical kaam": 1 to 3 tiny steps doable in two minutes on a phone. Show them as a checklist card.
 8. Share line aimed at one specific person: the friend who has exactly this problem.
-9. Close: comment "Day N+1" for the next lesson, follow, and tomorrow's topic as a question. Vary the wording and order daily. Say "kal", or "kal dopahar"; never an exact minute.
+9. Close: comment "Day N+1" for the next lesson, follow, and tomorrow's topic as a question, with the series name said once here too ("kal, 21 Days of AI ke Day 3 mein..."). Vary the wording and order daily. Say "kal", or "kal dopahar"; never an exact minute.
+
+## Series name (user's rule, 27 Dec 2026: from Day 2 on, always say the series name with the day)
+Names: 21 Days of AI, 65 Days of Meta Ads, 65 Days of Google Ads, 60 Days of Digital Marketing, 15 Days of SEO.
+Use the name in all of these: the voice near the start and in the close, the header badge on every scene ("21 Days of AI | Day 2"), the big day scene, the cover, and the first two lines of the caption. kit/day-01-* was made before this rule: copy its build, not its "Day 1 of 21" wording.
 
 ## How the lines sound
 - Short spoken lines, 4 to 10 words, one idea each. Break a long thought into two lines that lead into each other with aur, lekin, toh, isliye.
@@ -29,4 +33,4 @@ The user's reference is instagram.com/me_mohit_rajput (27 Dec 2026: "we gotta fo
 His trailer is by far his most-viewed reel, so give each series one: common struggle -> "sach ye hai" -> what the series covers week by week -> who it is for -> what we won't promise -> follow and comment one word.
 
 ## Check before generating audio
-All 9 beats present, in order? Hook is a question under 6 seconds? Concept answered by 15 s? Sach beat, task, share line and comment line there? No line copied from the reference?
+All 9 beats present, in order? Hook is a question under 6 seconds? Concept answered by 15 s? Series name said with the day at the start and in the close, and shown in the badge, day scene, cover and caption? Sach beat, task, share line and comment line there? No line copied from the reference?
