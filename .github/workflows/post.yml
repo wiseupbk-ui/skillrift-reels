@@ -1,7 +1,7 @@
 name: Post today's reel
 on:
   schedule:
-    - cron: "23 13 * * *"   # 6:53 pm India time
+    - cron: "52 6 * * *"   # 12:22 pm India time; GitHub usually starts a few minutes late, so about 12:30
   workflow_dispatch:
 permissions:
   contents: write

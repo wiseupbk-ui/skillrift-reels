@@ -1,5 +1,5 @@
 # Weekly batch: how to make the next 7 reels
-The daily poster (.github/workflows/post.yml, 6:53 pm India time) posts one approved, due reel from queue/. This file is about filling that queue.
+The daily poster (.github/workflows/post.yml, about 12:30 pm India time) posts one approved, due reel from queue/. This file is about filling that queue.
 
 1. Look at queue/ and PLAN.md. Make the next 7 lessons that are not in queue/ yet, dated one per day after the last publish_on (never in the past). If 7 or more unposted reels are already waiting, stop and say so.
 2. Scripts. Hinglish, 60-70 seconds, about 150-165 words, one idea per reel, spoken like a real trainer (toh, dekho, ab), connected sentences, no choppy fragments, no jokes, no repeated sign-off. Shape: a hook with a real everyday Indian example, "Day N", the idea explained, one small task for today, what comes tomorrow. Original wording and examples only. Do not copy lines, look or examples from any other creator. Check every factual claim (menus, prices, policies, platform features) on the web before using it; no made-up numbers, results or testimonials. Write the voice script in Devanagari with English terms in English; captions in Roman Hinglish.
