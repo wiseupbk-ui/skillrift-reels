@@ -1,9 +1,9 @@
 # Series plan (one reel a day)
-Order: Trailer -> 21 Days of AI -> 65 Days of Meta Ads -> 65 Days of Google Ads -> 60 Days of Digital Marketing -> 15 Days of SEO.
+Order: Trailer -> Learn AI in 21 Days -> Learn Meta Ads in 65 Days -> Learn Google Ads in 65 Days -> Learn Digital Marketing in 60 Days -> Learn SEO in 15 Days.
 Queue folders are numbered straight through: 000 trailer, 001-021 AI, 022-086 Meta Ads, 087-151 Google Ads, 152-211 Digital Marketing, 212-226 SEO.
 When a series is about to start, write its full topic list here first (each lesson builds on the last), then make the reels.
 
-## 21 Days of AI
+## Learn AI in 21 Days
 Week 1, basics aur sahi prompts
 1. AI jhooth kyun bolta hai? (made)
 2. AI se sahi sawaal kaise poochein
