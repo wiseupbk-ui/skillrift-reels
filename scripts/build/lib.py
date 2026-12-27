@@ -2,6 +2,7 @@
 import sys, re, os, json, subprocess as sp
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NUM={'1':'one','2':'two','3':'three','4':'four','5':'five','6':'six','7':'seven','8':'eight','9':'nine','10':'das','21':'twenty one','15':'pandrah','30':'tees','40':'chaalees'}
+PH={'one':'van','two':'tu','three':'thri','twenty':'tventi','few':'fyu','we':'vi','eight':'et','nine':'nain','five':'faiv','six':'siks','page':'pej','days':'dez','day':'de','the':'da','up':'ap'}
 def words(text):
     out=[]
     for tok in text.split():
@@ -10,7 +11,7 @@ def words(text):
         if '=' in tok: 
             # punctuation written after the override belongs to the display word
             m=re.search(r'[,.?!]$',tok); d=d+(m.group(0) if m else '')
-        out.append((d,core))
+        core=' '.join(PH.get(x,x) for x in core.split()); out.append((d,core))
     return out
 def align(mp3,ws):
     import torch,torchaudio,numpy as np
